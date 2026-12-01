@@ -1,0 +1,22 @@
+[package]
+name = "sync-everything-gui"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+sync-everything-core.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+eframe.workspace = true
+sys-locale.workspace = true
+
+[dev-dependencies]
+egui_kittest = { version = "0.38", features = ["wgpu", "eframe"] }
+image = { version = "0.25", default-features = false, features = ["png"] }
+tempfile.workspace = true
+ureq.workspace = true
+
+[lints]
+workspace = true

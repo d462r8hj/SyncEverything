@@ -1,0 +1,23 @@
+[package]
+name = "sync-everything-cli"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "sync-everything"
+path = "src/main.rs"
+
+[dependencies]
+sync-everything-core.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+clap.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
+ureq.workspace = true
+
+[lints]
+workspace = true
